@@ -10,10 +10,10 @@ export function ServicesSection() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">
-            Our Services
+            What We Deliver
           </div>
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">
-            Tailored AI Solutions
+            We don't just advise—we build fast, smart, and lean.
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
             We offer a comprehensive suite of AI services designed to integrate seamlessly with your business and drive growth.
@@ -24,14 +24,12 @@ export function ServicesSection() {
             const Icon = Icons[service.icon as IconName] as React.ElementType;
             return (
               <Card key={service.title} className="hover:shadow-lg transition-shadow">
-                <CardHeader className="flex flex-row items-center gap-4">
-                  <div className="grid gap-1">
-                    <div className="flex items-center gap-3">
-                        {Icon && <Icon className="h-8 w-8 text-primary" />}
-                        <CardTitle className="font-headline">{service.title}</CardTitle>
+                <CardHeader className="flex flex-row items-start gap-4">
+                    {Icon && <Icon className="h-8 w-8 text-primary mt-1" />}
+                    <div className="grid gap-1">
+                        <CardTitle className="font-headline text-left">{service.title}</CardTitle>
+                        <CardDescription className="text-left pt-2">{service.description}</CardDescription>
                     </div>
-                    <CardDescription className="pt-2">{service.description}</CardDescription>
-                  </div>
                 </CardHeader>
               </Card>
             );

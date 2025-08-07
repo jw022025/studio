@@ -9,13 +9,16 @@ export function AboutSection() {
             About Us
           </div>
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
-            Who We Are
+            AI Consulting & Decision Intelligence
           </h2>
           <p className="text-muted-foreground md:text-lg/relaxed">
-            Aigenix Solutions is a premier AI consulting company dedicated to helping businesses harness the power of artificial intelligence. We specialize in AI strategy, machine learning model development, and advanced data analytics.
+            We help small and mid-sized businesses implement practical, decision-focused AI—with a speed and flexibility that traditional consultancies can't match.
           </p>
           <p className="text-muted-foreground md:text-lg/relaxed">
-            Our team of experts brings extensive experience from a variety of industries, enabling us to deliver custom AI solutions that are perfectly tailored to meet the unique needs and challenges of our clients. At Aigenix, we believe in building partnerships to drive innovation and achieve measurable results.
+            At AIGenix Solutions, we specialize in Agentic AI development, combining autonomous AI agents with a lean, expert engineering team to accelerate delivery without compromising quality.
+          </p>
+          <p className="text-muted-foreground md:text-lg/relaxed">
+            Our sweet spot: decision automation and fraud prevention in finance and healthcare—seamlessly integrated into your existing workflows using open-source tech and Google Cloud tools like Gemini, Firebase, and FlutterFlow.
           </p>
         </div>
         <div className="flex justify-center">

@@ -1,23 +1,33 @@
 export const services = [
   {
-    title: "AI Strategy Consulting",
-    description: "We help you define your AI vision and create a roadmap for successful implementation.",
-    icon: "BrainCircuit",
-  },
-  {
-    title: "Machine Learning Solutions",
-    description: "Custom machine learning models to solve your unique business challenges.",
+    title: "Agentic AI workflows with real-world impact",
+    description: "We build and deploy autonomous AI agents that deliver tangible results and seamlessly integrate into your operations.",
     icon: "Bot",
   },
   {
-    title: "Data Analytics & Insights",
-    description: "Unlock the power of your data with advanced analytics and visualization.",
-    icon: "BarChart",
+    title: "Decisioning systems for financial and healthcare fraud detection",
+    description: "Leverage our expertise in creating sophisticated systems that identify and prevent fraudulent activities in real-time.",
+    icon: "ShieldCheck",
   },
   {
-    title: "AI-Powered Automation",
-    description: "Streamline your operations and improve efficiency with intelligent automation.",
-    icon: "Wand",
+    title: "Business rules + AI agent orchestration",
+    description: "We combine your existing business logic with intelligent AI agents to create powerful, automated decision-making workflows.",
+    icon: "Network",
+  },
+  {
+    title: "Multilingual interfaces",
+    description: "Expand your reach with AI-powered interfaces that support multiple languages, including English, French, Spanish, and Haitian Creole.",
+    icon: "Languages",
+  },
+  {
+    title: "Rapid prototyping & MVPs using AI-powered dev workflows",
+    description: "Accelerate your development cycle with our AI-driven approach to building and launching minimum viable products.",
+    icon: "Rocket",
+  },
+  {
+    title: "Full support for integration, deployment, and team training",
+    description: "We provide end-to-end support to ensure a smooth transition, from initial integration to comprehensive team training.",
+    icon: "Users",
   },
 ];
 
