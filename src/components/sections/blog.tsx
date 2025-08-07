@@ -28,7 +28,7 @@ export function BlogSection() {
                           src={post.image}
                           fill
                           alt={post.title}
-                          className="object-cover"
+                          className={cn("object-cover object-center", post.imageClassName)}
                       />
                     </div>
                  </CardHeader>

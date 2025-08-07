@@ -39,6 +39,7 @@ export const blogPosts = [
     author: "Jane Doe",
     category: "Ethics",
     image: "/images/ethical_ai_landscape.png",
+    imageClassName: "object-top",
   },
   {
     title: "The Future of Generative AI in Business",
