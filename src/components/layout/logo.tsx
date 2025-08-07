@@ -1,35 +1,63 @@
-export function Logo() {
+import type { SVGProps } from 'react';
+
+export function Logo(props: SVGProps<SVGSVGElement>) {
   return (
-    <svg
-      width="190"
-      height="50"
-      viewBox="0 0 190 50"
-      xmlns="http://www.w3.org/2000/svg"
-      className="h-auto w-auto"
-    >
+    <svg width="224" height="72" viewBox="0 0 224 72" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
       <defs>
-        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#00BFFF" />
-          <stop offset="100%" stopColor="#1E90FF" />
+        <linearGradient id="logoIconGradient" x1="0.5" y1="0" x2="0.5" y2="1">
+          <stop stopColor="hsl(var(--primary))"/>
+          <stop offset="1" stopColor="hsl(var(--accent))"/>
+        </linearGradient>
+        <linearGradient id="logoTextGradient" x1="0.5" y1="0" x2="0.5" y2="1">
+           <stop stopColor="hsl(var(--primary))"/>
+           <stop offset="1" stopColor="hsl(var(--accent))"/>
         </linearGradient>
       </defs>
-      <g fontFamily="Roboto, sans-serif">
-        <text
-          x="5"
-          y="40"
-          fontSize="40"
-          fontWeight="bold"
-          fill="url(#logoGradient)"
-        >
-          ai
-        </text>
-        <text x="50" y="27" fontSize="28" fontWeight="500" fill="#4169E1">
-          genix
-        </text>
-        <text x="50" y="48" fontSize="16" fontWeight="400" fill="#4682B4">
-          Solutions LLC
-        </text>
-      </g>
+      
+      <text 
+        x="-2" 
+        y="68" 
+        fontFamily="'Space Grotesk', sans-serif" 
+        fontSize="87.12" 
+        fontWeight="bold" 
+        fill="url(#logoIconGradient)"
+      >
+        a
+      </text>
+
+      <text 
+        x="42" 
+        y="68" 
+        fontFamily="'Space Grotesk', sans-serif" 
+        fontSize="72" 
+        fontWeight="bold" 
+        fill="url(#logoIconGradient)"
+      >
+        i
+      </text>
+
+      <text 
+        x="65" 
+        y="42" 
+        fontFamily="'Space Grotesk', sans-serif" 
+        fontSize="32.813" 
+        fontWeight="bold" 
+        fill="url(#logoTextGradient)"
+      >
+        genix
+      </text>
+      
+      <text 
+        x="65" 
+        y="70.5" 
+        fontFamily="'Space Grotesk', sans-serif" 
+        fontSize="21.508" 
+        fontWeight="bold" 
+        fill="url(#logoTextGradient)"
+      >
+        Solutions
+      </text>
+
     </svg>
   );
 }
