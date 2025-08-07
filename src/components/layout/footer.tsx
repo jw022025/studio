@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { Bot, Twitter, Facebook, Linkedin, Instagram, Slack } from "lucide-react";
+import { Twitter, Facebook, Linkedin, Instagram, Slack } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "../ui/checkbox";
+import { Logo } from "./logo";
 
 const socialLinks = [
   { name: "Twitter", icon: Twitter, href: "#" },
@@ -23,8 +24,7 @@ export function Footer() {
       <div className="container grid grid-cols-1 gap-8 px-4 py-12 md:grid-cols-3 md:px-6">
         <div className="flex flex-col items-start gap-4">
           <Link href="/" className="flex items-center gap-2">
-            <Bot className="h-6 w-6 text-primary" />
-            <span className="text-lg font-semibold font-headline">Aigenix</span>
+            <Logo />
           </Link>
           <p className="text-sm text-muted-foreground">
             Your partner in AI-driven innovation and transformation.
