@@ -31,8 +31,6 @@ export const services = [
   },
 ];
 
-export const caseStudies = [];
-
 export const blogPosts = [
   {
     title: "Navigating the Ethical Landscape of AI",
@@ -40,15 +38,7 @@ export const blogPosts = [
     date: "2024-07-22",
     author: "Jane Doe",
     category: "Ethics",
-    image: "/images/ethical_ai_landscape.png",
-  },
-  {
-    title: "AI Implementation Strategies in Fraud Detection Systems",
-    description: "Exploring effective strategies for implementing AI to detect and prevent fraudulent activities in real-time.",
-    date: "2024-07-15",
-    author: "John Smith",
-    category: "Development",
-    image: "/images/ai_fraud_detection.png",
+    image: "/images/blog-1.png",
   },
   {
     title: "The Future of Generative AI in Business",
@@ -56,6 +46,14 @@ export const blogPosts = [
     date: "2024-06-28",
     author: "Alex Ray",
     category: "Trends",
-    image: "/images/future_genai_business.png",
+    image: "/images/blog-2.png",
+  },
+  {
+    title: "AI Implementation Strategies in Fraud Detection Systems",
+    description: "Exploring effective strategies for implementing AI to detect and prevent fraudulent activities in real-time.",
+    date: "2024-07-15",
+    author: "John Smith",
+    category: "Development",
+    image: "/images/blog-3.png",
   },
 ];
