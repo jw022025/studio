@@ -25,7 +25,7 @@ export const caseStudies = [
   {
     title: "Manufacturing Process Optimization",
     description: "Achieved a 30% increase in efficiency for a major manufacturing client by implementing predictive quality control using machine learning.",
-    image: "https://placehold.co/600x400.png",
+    image: "/images/fraud_detection_ai_strategies.png",
     hint: "factory manufacturing",
     tags: ["Machine Learning", "Optimization"],
   },
@@ -51,17 +51,20 @@ export const blogPosts = [
     description: "Exploring the transformative impact of generative AI on industries from marketing to product design.",
     date: "2024-07-15",
     author: "Jane Doe",
+    image: "/images/future_genai_business.png",
   },
   {
     title: "Navigating the Ethics of Artificial Intelligence",
     description: "A deep dive into the ethical considerations and responsibilities of developing and deploying AI systems.",
     date: "2024-06-28",
     author: "John Smith",
+    image: "/images/ethical_ai_landscape.png",
   },
   {
     title: "Getting Started with Data Analytics",
     description: "A beginner's guide to understanding and leveraging data analytics for business growth.",
     date: "2024-06-10",
     author: "Alex Ray",
+    image: "https://placehold.co/600x400.png",
   },
 ];

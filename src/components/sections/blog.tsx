@@ -1,7 +1,8 @@
-import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from "@/components/ui/card";
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { blogPosts } from "@/lib/data";
 import Link from "next/link";
+import Image from "next/image";
 import { format } from "date-fns";
 
 export function BlogSection() {
@@ -21,12 +22,23 @@ export function BlogSection() {
         </div>
         <div className="mx-auto grid gap-6 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
           {blogPosts.map((post) => (
-            <Card key={post.title} className="flex flex-col">
-              <CardHeader>
+            <Card key={post.title} className="flex flex-col overflow-hidden hover:shadow-xl transition-shadow">
+              {post.image && (
+                 <CardHeader className="p-0">
+                    <Image
+                        src={post.image}
+                        width={600}
+                        height={400}
+                        alt={post.title}
+                        className="w-full h-auto object-cover"
+                    />
+                 </CardHeader>
+              )}
+              <CardContent className="p-6 flex-grow">
                 <CardTitle className="font-headline">{post.title}</CardTitle>
-                <CardDescription>{post.description}</CardDescription>
-              </CardHeader>
-              <CardFooter className="flex justify-between items-center mt-auto">
+                <CardDescription className="mt-2">{post.description}</CardDescription>
+              </CardContent>
+              <CardFooter className="flex justify-between items-center mt-auto p-6">
                 <div className="text-sm text-muted-foreground">
                   <p>{post.author}</p>
                   <p>{format(new Date(post.date), "MMMM d, yyyy")}</p>

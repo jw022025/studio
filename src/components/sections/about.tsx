@@ -20,7 +20,7 @@ export function AboutSection() {
         </div>
         <div className="flex justify-center">
             <Image
-                src="/images/about-us.png"
+                src="/images/about-us-image.png"
                 width={700}
                 height={550}
                 alt="About Aigenix"
