@@ -39,6 +39,7 @@ export const blogPosts = [
     author: "Jane Doe",
     category: "Ethics",
     image: "/images/ethical_ai_landscape.png",
+    imageClassName: "object-right",
   },
   {
     title: "The Future of Generative AI in Business",
@@ -47,6 +48,7 @@ export const blogPosts = [
     author: "Alex Ray",
     category: "Trends",
     image: "/images/future_genai_business.png",
+    imageClassName: "object-right",
   },
   {
     title: "AI Implementation Strategies in Fraud Detection Systems",

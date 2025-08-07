@@ -4,6 +4,7 @@ import { blogPosts } from "@/lib/data";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 export function BlogSection() {
   return (
@@ -27,7 +28,7 @@ export function BlogSection() {
                         width={600}
                         height={400}
                         alt={post.title}
-                        className="w-full h-auto object-cover aspect-[3/2]"
+                        className={cn("w-full h-auto object-cover aspect-[3/2]", post.imageClassName)}
                     />
                  </CardHeader>
               )}
