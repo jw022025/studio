@@ -1,6 +1,6 @@
 "use client";
 
-import * a_s React from "react";
+import * as React from "react";
 import { Languages } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
