@@ -20,12 +20,11 @@ export function AboutSection() {
         </div>
         <div className="flex justify-center">
             <Image
-                src="https://placehold.co/700x550.png"
+                src="/images/about-us.png"
                 width={700}
                 height={550}
                 alt="About Aigenix"
                 className="overflow-hidden rounded-xl object-cover"
-                data-ai-hint="team meeting"
             />
         </div>
       </div>
