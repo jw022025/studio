@@ -28,7 +28,7 @@ export function BlogSection() {
                         width={600}
                         height={400}
                         alt={post.title}
-                        className={cn("w-full h-auto object-cover aspect-[3/2]", post.imageClassName)}
+                        className={cn("w-full h-auto object-cover", post.imageClassName)}
                     />
                  </CardHeader>
               )}
