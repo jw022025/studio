@@ -35,24 +35,27 @@ export const caseStudies = [];
 
 export const blogPosts = [
   {
-    title: "The Future of Generative AI in Business",
-    description: "Exploring the transformative impact of generative AI on industries from marketing to product design.",
-    date: "2024-07-15",
-    author: "Jane Doe",
-    image: "/images/future_genai_business.png",
-  },
-  {
-    title: "Navigating the Ethics of Artificial Intelligence",
+    title: "Navigating the Ethical Landscape of AI",
     description: "A deep dive into the ethical considerations and responsibilities of developing and deploying AI systems.",
-    date: "2024-06-28",
-    author: "John Smith",
+    date: "2024-07-22",
+    author: "Jane Doe",
+    category: "Ethics",
     image: "/images/ethical_ai_landscape.png",
   },
   {
-    title: "Getting Started with Data Analytics",
-    description: "A beginner's guide to understanding and leveraging data analytics for business growth.",
-    date: "2024-06-10",
+    title: "AI Implementation Strategies in Fraud Detection Systems",
+    description: "Exploring effective strategies for implementing AI to detect and prevent fraudulent activities in real-time.",
+    date: "2024-07-15",
+    author: "John Smith",
+    category: "Development",
+    image: "/images/ai_fraud_detection.png",
+  },
+  {
+    title: "The Future of Generative AI in Business",
+    description: "Exploring the transformative impact of generative AI on industries from marketing to product design.",
+    date: "2024-06-28",
     author: "Alex Ray",
-    image: "https://placehold.co/600x400.png",
+    category: "Trends",
+    image: "/images/future_genai_business.png",
   },
 ];

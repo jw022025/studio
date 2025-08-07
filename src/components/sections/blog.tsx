@@ -1,28 +1,25 @@
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@/components/ui/card";
+import { Card, CardHeader, CardTitle, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { blogPosts } from "@/lib/data";
 import Link from "next/link";
 import Image from "next/image";
-import { format } from "date-fns";
+import { ArrowRight } from "lucide-react";
 
 export function BlogSection() {
   return (
-    <section id="blog" className="w-full">
+    <section id="blog" className="w-full bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">
-            Our Blog
-          </div>
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">
-            Insights and News
+            AI Insights Blog
           </h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Stay updated with the latest trends, insights, and news from the world of AI and machine learning.
+            Stay ahead of the curve with our latest articles, research, and perspectives on the world of AI.
           </p>
         </div>
-        <div className="mx-auto grid gap-6 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid gap-8 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
           {blogPosts.map((post) => (
-            <Card key={post.title} className="flex flex-col overflow-hidden hover:shadow-xl transition-shadow">
+            <Card key={post.title} className="flex flex-col overflow-hidden bg-background hover:shadow-xl transition-shadow rounded-lg">
               {post.image && (
                  <CardHeader className="p-0">
                     <Image
@@ -30,21 +27,17 @@ export function BlogSection() {
                         width={600}
                         height={400}
                         alt={post.title}
-                        className="w-full h-auto object-cover"
+                        className="w-full h-auto object-cover aspect-[3/2]"
                     />
                  </CardHeader>
               )}
-              <CardContent className="p-6 flex-grow">
-                <CardTitle className="font-headline">{post.title}</CardTitle>
-                <CardDescription className="mt-2">{post.description}</CardDescription>
+              <CardContent className="p-6 flex-grow flex flex-col">
+                 <p className="text-sm text-primary font-medium mb-2">{post.category}</p>
+                <CardTitle className="font-headline text-lg mb-auto">{post.title}</CardTitle>
               </CardContent>
-              <CardFooter className="flex justify-between items-center mt-auto p-6">
-                <div className="text-sm text-muted-foreground">
-                  <p>{post.author}</p>
-                  <p>{format(new Date(post.date), "MMMM d, yyyy")}</p>
-                </div>
-                <Button variant="link" asChild>
-                    <Link href="#">Read More</Link>
+              <CardFooter className="mt-auto p-6">
+                 <Button variant="link" asChild className="p-0 h-auto">
+                    <Link href="#">Read More <ArrowRight className="ml-2 h-4 w-4" /></Link>
                 </Button>
               </CardFooter>
             </Card>
