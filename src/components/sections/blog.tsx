@@ -23,13 +23,12 @@ export function BlogSection() {
             <Card key={post.title} className="flex flex-col overflow-hidden bg-background hover:shadow-xl transition-shadow rounded-lg">
               {post.image && (
                  <CardHeader className="p-0">
-                    <div className="h-40 w-full bg-muted">
+                    <div className="relative h-48 w-full bg-muted">
                       <Image
                           src={post.image}
-                          width={600}
-                          height={400}
+                          fill
                           alt={post.title}
-                          className="w-full h-full object-contain"
+                          className="object-cover"
                       />
                     </div>
                  </CardHeader>
