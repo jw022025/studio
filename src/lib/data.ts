@@ -31,29 +31,7 @@ export const services = [
   },
 ];
 
-export const caseStudies = [
-  {
-    title: "Manufacturing Process Optimization",
-    description: "Achieved a 30% increase in efficiency for a major manufacturing client by implementing predictive quality control using machine learning.",
-    image: "/images/fraud_detection_ai_strategies.png",
-    hint: "factory manufacturing",
-    tags: ["Machine Learning", "Optimization"],
-  },
-  {
-    title: "Enhanced Customer Support",
-    description: "Reduced customer service response times by 25% through the deployment of AI-powered chatbots and a smart ticketing system.",
-    image: "https://placehold.co/600x400.png",
-    hint: "customer support",
-    tags: ["Chatbots", "NLP"],
-  },
-  {
-    title: "Predictive Maintenance for Transportation",
-    description: "Developed a system that reduced equipment downtime by 20% by predicting maintenance needs for a large transportation fleet.",
-    image: "https://placehold.co/600x400.png",
-    hint: "transportation logistics",
-    tags: ["Predictive Analytics", "IoT"],
-  },
-];
+export const caseStudies = [];
 
 export const blogPosts = [
   {
