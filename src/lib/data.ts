@@ -38,7 +38,7 @@ export const blogPosts = [
     date: "2024-07-22",
     author: "Jane Doe",
     category: "Ethics",
-    image: "/images/blog-1.png",
+    image: "/images/ethical_ai_landscape.png",
   },
   {
     title: "The Future of Generative AI in Business",
@@ -46,7 +46,7 @@ export const blogPosts = [
     date: "2024-06-28",
     author: "Alex Ray",
     category: "Trends",
-    image: "/images/blog-2.png",
+    image: "/images/future_genai_business.png",
   },
   {
     title: "AI Implementation Strategies in Fraud Detection Systems",
@@ -54,6 +54,6 @@ export const blogPosts = [
     date: "2024-07-15",
     author: "John Smith",
     category: "Development",
-    image: "/images/blog-3.png",
+    image: "/images/fraud_detection_ai_strategies.png",
   },
 ];
