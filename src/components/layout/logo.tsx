@@ -22,10 +22,10 @@ export function Logo() {
         >
           ai
         </text>
-        <text x="50" y="27" fontSize="28" fill="#4169E1">
+        <text x="48" y="27" fontSize="28" fill="#4169E1">
           genix
         </text>
-        <text x="50" y="48" fontSize="16" fill="#4682B4" fontWeight="normal">
+        <text x="48" y="48" fontSize="16" fill="#4682B4" fontWeight="normal">
           Solutions LLC
         </text>
       </g>
