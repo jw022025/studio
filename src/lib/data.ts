@@ -39,7 +39,7 @@ export const blogPosts = [
     date: "2024-07-22",
     author: "Jane Doe",
     category: "Ethics",
-    image: "/images/ethical_ai_landscape.png",
+    image: "/images/ethical-ai-landscape.png",
     imageClassName: "object-top",
   },
   {
@@ -48,7 +48,7 @@ export const blogPosts = [
     date: "2024-06-28",
     author: "Alex Ray",
     category: "Trends",
-    image: "/images/future_genai_business.png",
+    image: "/images/future-genai-business.png",
   },
   {
     title: "AI Implementation Strategies in Fraud Detection Systems",
@@ -56,6 +56,6 @@ export const blogPosts = [
     date: "2024-07-15",
     author: "John Smith",
     category: "Development",
-    image: "/images/fraud_detection_ai_strategies.png",
+    image: "/images/fraud-detection-ai-strategies.png",
   },
 ];
