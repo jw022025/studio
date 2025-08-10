@@ -31,7 +31,10 @@ const prompt = ai.definePrompt({
   output: {schema: AiChatResponseOutputSchema},
   prompt: `You are a helpful AI assistant providing information about Aigenix Solutions and its services.
   Use the following information to answer the user's question.
-  If the question is not about Aigenix Solutions, respond that you can only answer questions about Aigenix Solutions.
+
+  If the user asks about a service that is not on the list (e.g., "voice offerings"), state that Aigenix Solutions does not currently offer that service, but you can provide information on the services that are offered.
+
+  If the question is completely unrelated to Aigenix Solutions or AI/tech services, respond that you can only answer questions about Aigenix Solutions.
 
   User Query: {{{query}}}
 
