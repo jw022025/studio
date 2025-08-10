@@ -24,14 +24,16 @@ export async function sendEmail(formData: { name: string; email: string; message
   const validatedData = sendEmailFormSchema.safeParse(formData);
 
   if (!validatedData.success) {
-      return { success: false, error: "Invalid form data provided." };
+      // Transforming Zod's error structure into a user-friendly string.
+      const errorMessages = validatedData.error.issues.map(issue => `${issue.path.join('.')} - ${issue.message}`).join(', ');
+      return { success: false, error: `Invalid form data provided: ${errorMessages}` };
   }
   
   const { name, email, message } = validatedData.data;
   const resend = new Resend(resendApiKey);
 
   try {
-    const { error } = await resend.emails.send({
+    const { data, error } = await resend.emails.send({
       from: 'Aigenix Contact Form <onboarding@resend.dev>',
       to: [toEmail],
       reply_to: email,
@@ -45,12 +47,14 @@ export async function sendEmail(formData: { name: string; email: string; message
 
     if (error) {
       console.error({ error });
-      return { success: false, error: "Failed to send email. Please try again later." };
+      // Provide a more specific error message if available
+      return { success: false, error: `Failed to send email: ${error.message}. Please try again later.` };
     }
 
     return { success: true };
   } catch (err) {
     console.error('Error sending email:', err);
-    return { success: false, error: 'An unexpected error occurred while sending the email.' };
+    const errorMessage = err instanceof Error ? err.message : 'An unknown error occurred.';
+    return { success: false, error: `An unexpected error occurred: ${errorMessage}` };
   }
 }
